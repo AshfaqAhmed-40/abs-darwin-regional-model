@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+*.asv
+# Never commit model output or raw observations
+*.nc
+*.nc4
+*.mat
+*.bin
+*.data
+*.meta
+data/raw/

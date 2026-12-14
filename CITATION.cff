@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Development of ECCO-Darwin regional downscaled simulation for the Amundsen and Bellingshausen Seas, Antarctica"
+authors:
+  - family-names: Ahmed
+    given-names: Ashfaq
+    affiliation: "Thayer School of Engineering, Dartmouth College"
+  - family-names: Nakayama
+    given-names: Yoshihiro
+    affiliation: "Thayer School of Engineering, Dartmouth College"
+  - family-names: Hyogo
+    given-names: Shuntaro
+    affiliation: "Thayer School of Engineering, Dartmouth College"
+type: software
+date-released: 2026-12-14
+url: "https://github.com/AshfaqAhmed-40/abs-darwin-regional-model"
