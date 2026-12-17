@@ -20,6 +20,11 @@
 
 ---
 
+> [!NOTE]
+> **Preliminary results.** The validation figures and statistics in this repository are preliminary. They come from the first multi-year ABS-Darwin simulation (v1, 1992–1996) and will change as the model develops.
+>
+> **Model credit.** The ABS-Darwin regional model, including its physical configuration, Darwin biogeochemical coupling and simulations, is developed in the **Nakayama Lab** at Dartmouth College, led by **Prof. Yoshihiro Nakayama**. This repository documents that model and the observational catalogue and validation work built on it.
+
 ## Contents
 
 - [Overview](#overview)
@@ -217,7 +222,7 @@ If you use this repository, please cite it using the metadata in [`CITATION.cff`
 
 ## Acknowledgements
 
-Developed in the Nakayama Lab, Thayer School of Engineering, Dartmouth College. Simulations were run on NASA Advanced Supercomputing (NAS) resources. We thank the GLODAP, BCO-DMO, Palmer LTER, ASPIRE, CHINARE and PANGAEA data providers, whose openly shared observations make this validation possible.
+The ABS-Darwin model is developed in the Nakayama Lab, Thayer School of Engineering, Dartmouth College, under the leadership of **Prof. Yoshihiro Nakayama**, who leads the group's regional ocean–ice–biogeochemistry model development and supervises this work. The observational catalogue and validation pipeline in this repository are built on that model. Simulations were run on NASA Advanced Supercomputing (NAS) resources. We thank the GLODAP, BCO-DMO, Palmer LTER, ASPIRE, CHINARE and PANGAEA data providers, whose openly shared observations make this validation possible.
 
 ## License
 
@@ -226,5 +231,5 @@ Released under the [MIT License](LICENSE).
 ---
 
 <div align="center">
-<sub>Maintained by <a href="https://ahmedashfaq.com/">Ashfaq Ahmed</a> · Dartmouth College · <a href="https://orcid.org/0009-0003-0561-0916">ORCID</a></sub>
+<sub>Maintained by <a href="https://ahmedashfaq.com/">Ashfaq Ahmed</a> · Nakayama Lab, Dartmouth College · <a href="https://orcid.org/0009-0003-0561-0916">ORCID</a></sub>
 </div>
